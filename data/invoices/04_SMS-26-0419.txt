@@ -1,0 +1,17 @@
+TAX INVOICE
+Vendor: Sri Murugan Steel Traders
+Vendor GSTIN: 33AAFCS4321K1ZH
+Buyer: Nova Components Pvt Ltd
+Buyer GSTIN: 29AABCN1234F1ZS
+Invoice No: SMS/26/0419
+Invoice Date: 2026-11-12
+PO No: PO-2026-101
+
+SKU | Description | Qty | Unit Price | GST
+STL-SHT-02 | Stl Sht 02 | 50 | 2,290.00 | 18%
+
+Taxable Total: 114,500.00
+CGST: 0.00
+SGST: 0.00
+IGST: 20,610.00
+Grand Total: 135,110.00

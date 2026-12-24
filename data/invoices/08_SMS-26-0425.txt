@@ -1,0 +1,17 @@
+TAX INVOICE
+Vendor: Sri Murugan Steel Traders
+Vendor GSTIN: 33AAFCS4321K1ZH
+Buyer: Nova Components Pvt Ltd
+Buyer GSTIN: 29AABCN1234F1ZS
+Invoice No: SMS/26/0425
+Invoice Date: 2026-11-20
+PO No: PO-2026-101
+
+SKU | Description | Qty | Unit Price | GST
+STL-ROD-12 | Stl Rod 12 | 100 | 640.00 | 18%
+
+Taxable Total: 64,000.00
+CGST: 5,760.00
+SGST: 5,760.00
+IGST: 0.00
+Grand Total: 75,520.00

@@ -1,0 +1,44 @@
+[
+  {
+    "grn_number": "GRN-5501",
+    "po_number": "PO-2026-101",
+    "lines": [
+      {
+        "sku": "STL-ROD-12",
+        "quantity_received": 300
+      },
+      {
+        "sku": "STL-SHT-02",
+        "quantity_received": 50
+      }
+    ]
+  },
+  {
+    "grn_number": "GRN-5502",
+    "po_number": "PO-2026-102",
+    "lines": [
+      {
+        "sku": "BOX-CRG-L",
+        "quantity_received": 1000
+      },
+      {
+        "sku": "TAPE-48",
+        "quantity_received": 300
+      }
+    ]
+  },
+  {
+    "grn_number": "GRN-5503",
+    "po_number": "PO-2026-103",
+    "lines": [
+      {
+        "sku": "CBL-4SQ",
+        "quantity_received": 500
+      },
+      {
+        "sku": "MCB-32A",
+        "quantity_received": 25
+      }
+    ]
+  }
+]

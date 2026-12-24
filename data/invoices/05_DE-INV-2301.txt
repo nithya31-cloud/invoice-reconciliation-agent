@@ -1,0 +1,17 @@
+TAX INVOICE
+Vendor: Deccan Electricals
+Vendor GSTIN: 36AAHCD5566M1Z3
+Buyer: Nova Components Pvt Ltd
+Buyer GSTIN: 29AABCN1234F1ZS
+Invoice No: DE/INV/2301
+Invoice Date: 2026-11-14
+PO No: PO-2026-103
+
+SKU | Description | Qty | Unit Price | GST
+MCB-32A | Mcb 32A | 40 | 410.00 | 18%
+
+Taxable Total: 16,400.00
+CGST: 0.00
+SGST: 0.00
+IGST: 2,952.00
+Grand Total: 19,352.00

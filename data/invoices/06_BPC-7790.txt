@@ -1,0 +1,17 @@
+TAX INVOICE
+Vendor: Bengaluru Packaging Co
+Vendor GSTIN: 29AAGCB7788L1ZR
+Buyer: Nova Components Pvt Ltd
+Buyer GSTIN: 29AABCN1234F1ZS
+Invoice No: BPC-7790
+Invoice Date: 2026-11-15
+PO No: PO-2026-102
+
+SKU | Description | Qty | Unit Price | GST
+TAPE-48 | Tape 48 | 120 | 42.00 | 12%
+
+Taxable Total: 5,040.00
+CGST: 302.40
+SGST: 302.40
+IGST: 0.00
+Grand Total: 5,644.80

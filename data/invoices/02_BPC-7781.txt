@@ -1,0 +1,18 @@
+TAX INVOICE
+Vendor: Bengaluru Packaging Co
+Vendor GSTIN: 29AAGCB7788L1ZR
+Buyer: Nova Components Pvt Ltd
+Buyer GSTIN: 29AABCN1234F1ZS
+Invoice No: BPC-7781
+Invoice Date: 2026-11-06
+PO No: PO-2026-102
+
+SKU | Description | Qty | Unit Price | GST
+BOX-CRG-L | Box Crg L | 1000 | 38.50 | 12%
+TAPE-48 | Tape 48 | 300 | 42.00 | 18%
+
+Taxable Total: 51,100.00
+CGST: 3,444.00
+SGST: 3,444.00
+IGST: 0.00
+Grand Total: 57,988.00

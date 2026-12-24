@@ -1,0 +1,56 @@
+[
+  {
+    "po_number": "PO-2026-101",
+    "vendor_gstin": "33AAFCS4321K1ZH",
+    "lines": [
+      {
+        "sku": "STL-ROD-12",
+        "quantity": 200,
+        "unit_price": 640.0,
+        "gst_rate": 18
+      },
+      {
+        "sku": "STL-SHT-02",
+        "quantity": 50,
+        "unit_price": 2150.0,
+        "gst_rate": 18
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-102",
+    "vendor_gstin": "29AAGCB7788L1ZR",
+    "lines": [
+      {
+        "sku": "BOX-CRG-L",
+        "quantity": 1000,
+        "unit_price": 38.5,
+        "gst_rate": 12
+      },
+      {
+        "sku": "TAPE-48",
+        "quantity": 300,
+        "unit_price": 42.0,
+        "gst_rate": 18
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-103",
+    "vendor_gstin": "36AAHCD5566M1Z3",
+    "lines": [
+      {
+        "sku": "CBL-4SQ",
+        "quantity": 500,
+        "unit_price": 96.0,
+        "gst_rate": 18
+      },
+      {
+        "sku": "MCB-32A",
+        "quantity": 40,
+        "unit_price": 410.0,
+        "gst_rate": 18
+      }
+    ]
+  }
+]
